@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Analytics Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-chart-simple"></i>
+            <div>
+                <h2>User Analytics</h2>
+                <p>Dashboard</p>
+            </div>
+        </div>
+
+        <ul class="menu">
+            <li class="active"><i class="fa-solid fa-house"></i> Dashboard</li>
+            <li><i class="fa-solid fa-users"></i> Users</li>
+            <li><i class="fa-solid fa-file"></i> Posts</li>
+            <li><i class="fa-solid fa-comment"></i> Comments</li>
+            <li><i class="fa-solid fa-chart-line"></i> Analytics</li>
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+        </ul>
+
+        <div class="api-status">
+            <h4>API Status</h4>
+            <p>All Systems Operational</p>
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="main">
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome Back 👋</p>
+            </div>
+
+            <button class="theme-btn">
+                🌙
+            </button>
+
+        </header>
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="card users">
+                <h3>Total Users</h3>
+                <h1 id="totalUsers">0</h1>
+            </div>
+
+            <div class="card posts">
+                <h3>Total Posts</h3>
+                <h1 id="totalPosts">0</h1>
+            </div>
+
+            <div class="card comments">
+                <h3>Total Comments</h3>
+                <h1 id="totalComments">0</h1>
+            </div>
+
+        </section>
+
+        <!-- SEARCH -->
+        <section class="search-section">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search users by name or email..."
+            >
+
+            <button id="refreshBtn">
+                Refresh Data
+            </button>
+
+        </section>
+
+        <div id="loading"></div>
+
+        <!-- GRID -->
+        <section class="dashboard-grid">
+
+            <!-- USERS -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    <h2>Users</h2>
+                </div>
+
+                <div id="usersContainer"></div>
+
+            </div>
+
+            <!-- POSTS -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    <h2>Recent Posts</h2>
+                </div>
+
+                <div id="postsContainer"></div>
+
+            </div>
+
+            <!-- LOGS -->
+            <div class="panel">
+
+                <div class="panel-header">
+                    <h2>API Logs</h2>
+                </div>
+
+                <div id="logsContainer"></div>
+
+            </div>
+
+        </section>
+
+        <!-- CHART -->
+        <section class="chart-section">
+
+            <h2>API Response Time</h2>
+
+            <canvas id="apiChart"></canvas>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>

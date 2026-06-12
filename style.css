@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+}
+
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    background:#041c54;
+    color:white;
+    padding:20px;
+}
+
+.logo{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.logo i{
+    font-size:30px;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    padding:15px;
+    margin-bottom:10px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.menu li:hover,
+.active{
+    background:#2f6cf7;
+}
+
+.api-status{
+    margin-top:80px;
+    padding:15px;
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:10px;
+}
+
+/* MAIN */
+
+.main{
+    flex:1;
+    padding:25px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.theme-btn{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+}
+
+/* CARDS */
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+.users{
+    border-left:5px solid #2f6cf7;
+}
+
+.posts{
+    border-left:5px solid #24a148;
+}
+
+.comments{
+    border-left:5px solid #9b51e0;
+}
+
+/* SEARCH */
+
+.search-section{
+    display:flex;
+    gap:15px;
+    margin:25px 0;
+}
+
+.search-section input{
+    flex:1;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+}
+
+.search-section button{
+    width:180px;
+    border:none;
+    background:#2f6cf7;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* GRID */
+
+.dashboard-grid{
+    display:grid;
+    grid-template-columns:1.4fr 1.4fr 1fr;
+    gap:20px;
+}
+
+.panel{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+.panel-header{
+    margin-bottom:15px;
+}
+
+.user-row{
+    display:flex;
+    justify-content:space-between;
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+.post-row{
+    padding:12px;
+    border-bottom:1px solid #eee;
+}
+
+.log{
+    padding:12px;
+    margin-bottom:10px;
+    background:#f7f7f7;
+    border-radius:8px;
+}
+
+/* CHART */
+
+.chart-section{
+    background:white;
+    margin-top:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,.05);
+}
+
+#loading{
+    color:#2f6cf7;
+    margin-bottom:15px;
+}
